@@ -31,10 +31,15 @@ version is available, it asks before installing it. Products, sales, settings an
 are **always kept**: they are stored separately in `%LOCALAPPDATA%\ModPOS` and are never
 replaced by an update or removed by uninstalling.
 
+**Already using ModPOS?** You don't need to reinstall. Close ModPOS, start it again from its
+shortcut while connected to the internet, and answer **Yes** to the update.
+
 ## Requirements
 
 - Windows 10 or 11 (64-bit).
 - An internet connection is needed only for updates. Selling works fully offline.
+- Optional (from version 1.2.0): a 58 mm ESC/POS receipt printer with its Windows driver installed.
+  Choose it in **Settings → Receipt printer**. Nothing is printed until a printer is chosen.
 
 ## Privacy
 
